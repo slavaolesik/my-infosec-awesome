@@ -3267,6 +3267,10 @@ This repository is created as an online bookmark for useful links, resources and
         <td>A tool for collecting RDP, web and VNC screenshots all in one place</td>
     </tr>
     <tr>
+        <td><a href="https://netapi.com/datasets-all-domains/">NetAPI</a></td>
+        <td>Per-TLD domain lists refreshed daily for 1,400+ TLDs, with DNS, IP, registrar and WHOIS dates for each domain, and day-by-day lists of registrations and deletions.</td>
+    </tr>
+    <tr>
         <td><a href="https://github.com/ninoseki/mihari">ninoseki/mihari</a></td>
         <td>A helper to run OSINT queries & manage results continuously</td>
     </tr>
